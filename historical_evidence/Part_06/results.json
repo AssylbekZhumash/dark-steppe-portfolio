@@ -1,0 +1,184 @@
+[
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T01",
+    "status": "PASS",
+    "evidence": "RU identity and education"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T02",
+    "status": "PASS",
+    "evidence": "Three lab entries and skills in each language"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T03",
+    "status": "PASS",
+    "evidence": "Achievement and future goal on separate sections"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T04",
+    "status": "PASS",
+    "evidence": "18 language switches; storage blocked"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T05",
+    "status": "PASS",
+    "evidence": "12 viewport/language combinations"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T06",
+    "status": "PASS",
+    "evidence": "All five menu links target and focus their sections"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T07",
+    "status": "PASS",
+    "evidence": "Skip link, Enter and reverse Tab"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T08",
+    "status": "PASS",
+    "evidence": "Profile URL, privacy copy, no form in scope"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T09",
+    "status": "PASS",
+    "evidence": "Unknown locale and anchor recover"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T10",
+    "status": "PASS",
+    "evidence": "Heading structure, decorative image, reduced motion"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T11",
+    "status": "PASS",
+    "evidence": "Both themes via keyboard"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T12",
+    "status": "PASS",
+    "evidence": "Only local requests; zero page errors or 4xx/5xx"
+  },
+  {
+    "engine": "chromium",
+    "version": "151.0.7922.34",
+    "id": "T13",
+    "status": "PASS",
+    "evidence": "UTF-8, title, description per locale"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T01",
+    "status": "PASS",
+    "evidence": "RU identity and education"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T02",
+    "status": "PASS",
+    "evidence": "Three lab entries and skills in each language"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T03",
+    "status": "PASS",
+    "evidence": "Achievement and future goal on separate sections"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T04",
+    "status": "PASS",
+    "evidence": "18 language switches; storage blocked"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T05",
+    "status": "PASS",
+    "evidence": "12 viewport/language combinations"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T06",
+    "status": "PASS",
+    "evidence": "All five menu links target and focus their sections"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T07",
+    "status": "PASS",
+    "evidence": "Skip link, Enter and reverse Tab"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T08",
+    "status": "PASS",
+    "evidence": "Profile URL, privacy copy, no form in scope"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T09",
+    "status": "PASS",
+    "evidence": "Unknown locale and anchor recover"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T10",
+    "status": "PASS",
+    "evidence": "Heading structure, decorative image, reduced motion"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T11",
+    "status": "PASS",
+    "evidence": "Both themes via keyboard"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T12",
+    "status": "PASS",
+    "evidence": "Only local requests; zero page errors or 4xx/5xx"
+  },
+  {
+    "engine": "firefox",
+    "version": "153.0",
+    "id": "T13",
+    "status": "PASS",
+    "evidence": "UTF-8, title, description per locale"
+  }
+]

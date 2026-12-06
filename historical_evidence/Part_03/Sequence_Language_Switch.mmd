@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor Visitor
+    participant Browser
+    participant Host as InfinityFree
+    participant Script as Optional JS
+    Note over Visitor,Browser: Current page /ru/index.html#projects
+    Visitor->>Browser: Select EN link in Projects section
+    Note over Browser: Link /en/index.html#projects
+    Browser->>Host: GET /en/index.html (no fragment)
+    Host-->>Browser: Static HTML with lang=en and metadata
+    Browser->>Host: GET shared CSS
+    Host-->>Browser: Stylesheet
+    Browser->>Browser: Render English content and navigate to #projects
+    Browser-->>Visitor: Same section in English
+    opt JavaScript available
+        Browser->>Script: Initialise navigation enhancement
+        Script-->>Browser: Update header language links for active section
+    end
+    Note over Browser,Host: Language is in the URL; no browser storage required

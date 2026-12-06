@@ -1,0 +1,39 @@
+classDiagram
+    class LocaleContent {
+        +string locale
+        +string title
+        +string description
+        +Section[] sections
+    }
+    class Section {
+        +string id
+        +string heading
+        +string[] blocks
+    }
+    class PageTemplate {
+        +string documentShell
+        +string navigationPartial
+        +string sectionPartial
+    }
+    class StaticBuilder {
+        +validateLocales()
+        +escapeText()
+        +renderPages()
+    }
+    class PublishedPage {
+        +string path
+        +string lang
+        +string html
+    }
+    class LanguageLink {
+        +string targetLocale
+        +string sectionId
+        +string href
+    }
+    LocaleContent "1" *-- "10" Section : contains
+    StaticBuilder ..> LocaleContent : reads
+    StaticBuilder ..> PageTemplate : uses
+    StaticBuilder ..> PublishedPage : generates
+    PublishedPage "1" *-- "1..*" LanguageLink : contains
+    LanguageLink ..> PublishedPage : targets
+    note for StaticBuilder "Logical responsibility; not required runtime classes"

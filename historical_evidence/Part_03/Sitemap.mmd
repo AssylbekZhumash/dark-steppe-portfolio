@@ -1,0 +1,18 @@
+flowchart TD
+    Root[Portfolio] --> KK["/index.html - Kazakh"]
+    Root --> RU["/ru/index.html - Russian"]
+    Root --> EN["/en/index.html - English"]
+    KK --> Sections[Identical section IDs in all languages]
+    RU --> Sections
+    EN --> Sections
+    Sections --> Home["#home - Introduction"]
+    Sections --> About["#about - About and skills"]
+    Sections --> Education["#education - Education"]
+    Sections --> Courses["#coursework - Completed and current courses"]
+    Sections --> Projects["#projects - Coursework portfolio"]
+    Sections --> Interests["#interests - Interests and activities"]
+    Sections --> Achievement["#achievements - Regional olympiad"]
+    Sections --> Plans["#plans - Future goals"]
+    Sections --> Contact["#contact - Public GitHub profile"]
+    Sections --> Privacy["#privacy - Privacy statement"]
+    Contact --> GitHub["https://github.com/AssylbekZhumash"]
